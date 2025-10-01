@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 My To-Do List</h1>
+            <p class="subtitle">Kelola tugas harianmu dengan mudah</p>
+        </header>
+
+        <!-- Form Input -->
+        <div class="form-container">
+            <form id="todoForm">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="todoInput" 
+                        placeholder="Masukkan tugas baru..."
+                        autocomplete="off"
+                    >
+                    <span class="error-message" id="todoError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <input 
+                        type="date" 
+                        id="dateInput"
+                    >
+                    <span class="error-message" id="dateError"></span>
+                </div>
+                
+                <button type="submit" class="btn-add">
+                    <span>+</span> Tambah Tugas
+                </button>
+            </form>
+        </div>
+
+        <!-- Filter -->
+        <div class="filter-container">
+            <label>Filter:</label>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="today">Hari Ini</button>
+                <button class="filter-btn" data-filter="upcoming">Mendatang</button>
+                <button class="filter-btn" data-filter="completed">Selesai</button>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number" id="totalTasks">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="activeTasks">0</span>
+                <span class="stat-label">Aktif</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="completedTasks">0</span>
+                <span class="stat-label">Selesai</span>
+            </div>
+        </div>
+
+        <!-- To-Do List -->
+        <div class="todo-list" id="todoList">
+            <div class="empty-state">
+                <p>📋 Belum ada tugas. Tambahkan tugas pertamamu!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
